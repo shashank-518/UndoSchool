@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import ArrowButton from "./Arrowbutton.jsx";
+import ArrowButton from "./ArrowButton.jsx";
 import HorizontalCourseCard from "./HorizontalCourseCard.jsx";
 
 const CARD_W   = 340;
