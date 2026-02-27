@@ -1,0 +1,71 @@
+Folder PATH listing for volume OS
+Volume serial number is 9E58-D42E
+C:.
+¦   App.jsx
+¦   index.css
+¦   main.jsx
+¦   structure.txt
+¦   
++---assests
+¦       Hand.gif
+¦       Happy.gif
+¦       HeroBoy.png
+¦       HeroGirl.png
+¦       
++---components
+¦   ¦   AgeSelector.jsx
+¦   ¦   HangingElement.jsx
+¦   ¦   HeroSection.jsx
+¦   ¦   Navbar.jsx
+¦   ¦   StudentLogo.jsx
+¦   ¦   ThemeToggle.jsx
+¦   ¦   
+¦   +---FilterTime
+¦   ¦       ArrowButton.jsx
+¦   ¦       FilterWithTime.jsx
+¦   ¦       HorizontalCourseCard.jsx
+¦   ¦       HorizontalCousel.jsx
+¦   ¦       
+¦   +---Modal
+¦   ¦       AuthModal.jsx
+¦   ¦       Field.jsx
+¦   ¦       SocialBtn.jsx
+¦   ¦       StrengthBar.jsx
+¦   ¦       
+¦   +---NewFeature
+¦   ¦       ArrowButton.jsx
+¦   ¦       CourseCard.jsx
+¦   ¦       CourseCarousel.jsx
+¦   ¦       Divider.jsx
+¦   ¦       NewLaunches.jsx
+¦   ¦       
+¦   +---PopularCatogeries
+¦   ¦       Carousel.jsx
+¦   ¦       PopularCatogeriespreview.jsx
+¦   ¦       
+¦   +---Teaching
+¦           Combine.jsx
+¦           TeacherCard.jsx
+¦           TeacherCourselDemo.jsx
+¦           
++---Data
+¦   ¦   ages.js
+¦   ¦   Teachers.js
+¦   ¦   
+¦   +---FilterTimeData
+¦   ¦       Courses.js
+¦   ¦       Tag_Colors.js
+¦   ¦       Time_Slots.jsx
+¦   ¦       
+¦   +---NewFeatureData
+¦   ¦       Coureses.js
+¦   ¦       Featured.js
+¦   ¦       TagPalette.js
+¦   ¦       
+¦   +---PopularCatogeries
+¦           Categories.jsx
+¦           Courses.js
+¦           
++---utils
+        validate.js
+        
